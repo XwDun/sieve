@@ -1,0 +1,55 @@
+{
+  "schema": "sieve/agreement@1",
+  "generatedAt": "2026-12-03T17:28:14.192Z",
+  "digest": "53ae069520a82645aa53745c7a2402a8354dddbe6d851a04341314f6f7188ef6",
+  "commit": "0bad28f",
+  "parents": {
+    "sa": "f1f2ba465e709cacfd0672ba94be3d477933142bee555d9230f80e0ed70e115a",
+    "sb": "60bdf50344e365fc153d5b4ae9939a3fe9b858b6f64fd585e569095a1cd46aa7"
+  },
+  "members": [
+    {
+      "id": "sa",
+      "name": "筛选人A",
+      "decided": 40,
+      "byDecision": {
+        "include": 31,
+        "exclude": 9,
+        "maybe": 0
+      },
+      "logHash": "f1f2ba465e709cacfd0672ba94be3d477933142bee555d9230f80e0ed70e115a",
+      "logLines": 40
+    },
+    {
+      "id": "sb",
+      "name": "筛选人B",
+      "decided": 40,
+      "byDecision": {
+        "include": 25,
+        "exclude": 14,
+        "maybe": 1
+      },
+      "logHash": "60bdf50344e365fc153d5b4ae9939a3fe9b858b6f64fd585e569095a1cd46aa7",
+      "logLines": 40
+    }
+  ],
+  "overlap": 40,
+  "agree": 34,
+  "percentAgreement": 0.85,
+  "fleissKappa": null,
+  "pairwise": [
+    {
+      "a": "sa",
+      "b": "sb",
+      "n": 40,
+      "agree": 34,
+      "percent": 0.85,
+      "kappa": 0.6566523605150214
+    }
+  ],
+  "disagreements": 6,
+  "resolvedDisagreements": 0,
+  "reasonMismatch": 1,
+  "pending": 0,
+  "complete": true
+}

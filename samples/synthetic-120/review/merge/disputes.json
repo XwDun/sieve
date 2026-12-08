@@ -1,0 +1,660 @@
+{
+  "schema": "sieve/disputes@1",
+  "generatedAt": "2026-12-04T11:52:56.807Z",
+  "digest": "7a5433ae104ae81557b7633af2a65f866a6058d94b34fb53b2b10c061544fe53",
+  "open": [],
+  "resolved": [
+    {
+      "recordId": "S006",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=farmland, exp=covid, out=perception, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.642Z"
+      }
+    },
+    {
+      "recordId": "S009",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-O",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=urban_blue, exp=covid, out=design, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.649Z"
+      }
+    },
+    {
+      "recordId": "S014",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=farmland, exp=covid, out=design, design=review",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.656Z"
+      }
+    },
+    {
+      "recordId": "S015",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-O",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=urban_green, exp=covid, out=ecology, design=review",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.663Z"
+      }
+    },
+    {
+      "recordId": "S032",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-O",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=urban_green, exp=covid, out=health_only, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.670Z"
+      }
+    },
+    {
+      "recordId": "S043",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-O",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=urban_blue, exp=covid, out=health_only, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.677Z"
+      }
+    },
+    {
+      "recordId": "S053",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=farmland, exp=covid, out=health_only, design=review",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.683Z"
+      }
+    },
+    {
+      "recordId": "S056",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=farmland, exp=noncovid, out=usage, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.689Z"
+      }
+    },
+    {
+      "recordId": "S064",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=forest, exp=noncovid, out=usage, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.696Z"
+      }
+    },
+    {
+      "recordId": "S065",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-E",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=urban_blue, exp=noncovid, out=ecology, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.703Z"
+      }
+    },
+    {
+      "recordId": "S066",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=forest, exp=covid, out=ecology, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.710Z"
+      }
+    },
+    {
+      "recordId": "S067",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=farmland, exp=covid, out=perception, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.717Z"
+      }
+    },
+    {
+      "recordId": "S071",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=indoor, exp=noncovid, out=health_only, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.724Z"
+      }
+    },
+    {
+      "recordId": "S072",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=farmland, exp=noncovid, out=usage, design=review",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.731Z"
+      }
+    },
+    {
+      "recordId": "S083",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-O",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=urban_blue, exp=covid, out=design, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.738Z"
+      }
+    },
+    {
+      "recordId": "S085",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-D",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "对象、暴露与结果均符合",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "include",
+        "note": "按 PECO 核对属性：pop=urban_blue, exp=covid, out=usage, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.745Z"
+      }
+    },
+    {
+      "recordId": "S089",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-E",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=urban_blue, exp=noncovid, out=ecology, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.751Z"
+      }
+    },
+    {
+      "recordId": "S096",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=indoor, exp=noncovid, out=ecology, design=review",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.758Z"
+      }
+    },
+    {
+      "recordId": "S097",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "对象、暴露与结果均符合",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-D",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "include",
+        "note": "按 PECO 核对属性：pop=urban_blue, exp=covid, out=perception, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.764Z"
+      }
+    },
+    {
+      "recordId": "S101",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-O",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=urban_blue, exp=covid, out=ecology, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.769Z"
+      }
+    },
+    {
+      "recordId": "S110",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=indoor, exp=noncovid, out=design, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.776Z"
+      }
+    },
+    {
+      "recordId": "S111",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=forest, exp=covid, out=usage, design=review",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.783Z"
+      }
+    },
+    {
+      "recordId": "S113",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-D",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "对象、暴露与结果均符合",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "include",
+        "note": "按 PECO 核对属性：pop=urban_blue, exp=covid, out=usage, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.788Z"
+      }
+    },
+    {
+      "recordId": "S115",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "对象、暴露与结果均符合",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-D",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "include",
+        "note": "按 PECO 核对属性：pop=urban_blue, exp=covid, out=usage, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.795Z"
+      }
+    },
+    {
+      "recordId": "S120",
+      "cells": {
+        "sa": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "按标准排除",
+          "ts": "2026-12-04T11:52:56.618Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "据摘要判断",
+          "ts": "2026-12-04T11:52:56.626Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "按 PECO 核对属性：pop=indoor, exp=covid, out=perception, design=empirical",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-04T11:52:56.801Z"
+      }
+    }
+  ],
+  "reasonMismatch": [],
+  "pending": []
+}

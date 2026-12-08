@@ -1,0 +1,24 @@
+{
+  "name": "dsh-sieve",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sieve: two-person literature screening with disagreement merge and hash-chained provenance",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "smoke": "node scripts/smoke.ts",
+    "sieve": "node scripts/sieve-cli.ts"
+  },
+  "license": "MIT"
+}

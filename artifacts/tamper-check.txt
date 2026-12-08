@@ -1,0 +1,22 @@
+﻿# 篡改检测演示（在样例的一份副本上故意手改一行，未更新哈希）
+#
+# 编辑前（decisions/sb.jsonl 第 37 行）：
+# {"seq":37,"ts":"2026-12-03T17:12:06.251Z","kind":"decision","member":"sb","recordId":"R037","decision":"exclude","reason":"X-P","note":"研究对象是森林游憩，不在城市绿地范围","prev":"672bdff1b58e966f7778c05aa4b89ab9d60485cb4bab6bfe146038305f830f11","hash":"8d37d15b2d786ad2a17951f1332201b04e6df50abc99dd857660480efa20006b"}
+# 编辑后：把 decision 由 exclude 改成 include，prev/hash 保持原样。
+# 下面是 sieve_verify 的输出：
+
+FAIL · 10/13 项通过 · 记录 40 条 · 城市绿地在 COVID-19 期间的使用变化：标题-摘要筛选（样例）
+
+✓ batch 记录批次未被改动 — records.jsonl 40 条，sha256 b9ed108d1095…；review.json 记录 b9ed108d1095…
+✓ ids 记录编号唯一且标题非空 — 唯一 40/40，空标题 无
+✗ chains 各成员判定日志哈希链完整 — sa: 完整，40 条；sb: 第 37 行断裂（content hash mismatch on line 37 (stored 8d37d15b2d78…, recomputed 8878c0797b2c…)），40 条
+✓ seq 日志序号从 1 连续递增 — 序号连续
+✗ decisions 判定值、理由编码与记录编号合法 — sb seq 37: 理由 X-P 与判定 include 不匹配
+✗ merge 合并产物与当前日志一致（未过期） — agreement.digest 过期（50db12284ea2… ≠ 当前 8c2ec620c6c2…）；分支在合并后又有提交，先重新合并；日志哈希已变：sb
+✓ sheet 讨论单与未决分歧一一对应 — 当前无未决分歧
+✓ resolutions 定案记录署名齐全、晚于双方判定 — 6 条定案记录全部合规
+✓ history 合并提交链完整，父提交都存在 — 1 个合并提交，父提交全部可解析
+✓ refs refs.json 与合并历史一致 — refs 记录 1 个合并，分支头与最近合并的父提交一致
+✓ coverage 每位成员已判定全部记录 — 筛选人A 40/40 · 筛选人B 40/40
+✓ counts 计数自洽（纳入+排除+待定+未决=记录数） — 最终 纳入 29 · 排除 11 · 待定 0 · 未决 0；一致 35 + 分歧 5 = 共同覆盖 40
+✓ stats 一致性统计与逐条记录相符 — 共同覆盖 40/40，一致率 87.5%，κ sa-sb=0.705

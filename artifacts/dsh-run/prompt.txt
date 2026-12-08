@@ -1,0 +1,19 @@
+你是这轮双人文献筛选的筛选人 B（成员 id：sb），同时负责合并。工作区在 C:\Users\phrixa\Desktop\第四期\科研-1\submission\artifacts\dsh-run\review。
+
+重要：筛选人 A 的判定已经写在同一工作区，但你在合并之前不要打开 merge/ 目录，也不要读取 decisions/sa.jsonl；这样才能保证两人独立。
+
+筛选标准（PECO）：
+- P：城市绿地/公园（含城市森林、滨水绿地、街道绿化）
+- E：以疫情或防疫限制作为暴露或时间背景
+- O：使用量、访问量或使用行为（含频率、时长，以及感知/偏好中反映出的使用）
+- D：任何实证设计（问卷、手机信令、社媒、现场计数）
+
+请按顺序完成：
+1. 调用 sieve_status 看工作区状态（分支头、上次合并、未判定条数）。
+2. 调用 sieve_next（member="sb"，limit=10）取待筛记录。
+3. 逐条判断，用 sieve_decide 写入：decision 取 include/exclude/maybe；reason 用 codebook 编码且前缀一致（I-/X-/M-）；note 写具体依据。
+4. 写出全部 6 条后调用 sieve_merge 合并，报告合并提交号、一致率、分歧条数与记录编号。
+5. 对每条分歧调用 sieve_resolve 写入最终决定（final 取 include 或 exclude），note 写依据。
+6. 再调用 sieve_merge，然后用 sieve_diff 查看最近一次合并之后的变化，再用 sieve_verify 核对，报告通过项数与是否 PASS。
+
+最后用两三句话总结：纳入了哪些、排除了哪些、分歧最终怎么定。

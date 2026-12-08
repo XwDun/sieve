@@ -1,0 +1,21 @@
+# Dependencies and generated installation material
+node_modules/
+*.tgz
+plugin/sieve.patch.yml
+
+# Local Python, logs, and editor files
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.log
+
+# Cold-start caches and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Submission archives are built outside this repository
+*.zip

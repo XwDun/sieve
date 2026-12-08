@@ -1,0 +1,56 @@
+{
+  "schema": "sieve/agreement@1",
+  "generatedAt": "2026-12-04T11:52:56.807Z",
+  "digest": "7a5433ae104ae81557b7633af2a65f866a6058d94b34fb53b2b10c061544fe53",
+  "commit": "e3a54d9",
+  "parents": {
+    "sa": "8fd156162c50bb30894012e39eee6b578b3e5ee8184c58f68f887473d4afdd15",
+    "sb": "26e4a177434a289ffbff7a93e58edfa3562fafcdeee61cf1854c6bfc65644b4c",
+    "res": "43c69bffceb678aa70b01915c75adfdd46ac584e2c557d9456deae968b94195d"
+  },
+  "members": [
+    {
+      "id": "sa",
+      "name": "模拟筛选人A",
+      "decided": 120,
+      "byDecision": {
+        "include": 18,
+        "exclude": 102,
+        "maybe": 0
+      },
+      "logHash": "8fd156162c50bb30894012e39eee6b578b3e5ee8184c58f68f887473d4afdd15",
+      "logLines": 120
+    },
+    {
+      "id": "sb",
+      "name": "模拟筛选人B",
+      "decided": 120,
+      "byDecision": {
+        "include": 29,
+        "exclude": 91,
+        "maybe": 0
+      },
+      "logHash": "26e4a177434a289ffbff7a93e58edfa3562fafcdeee61cf1854c6bfc65644b4c",
+      "logLines": 120
+    }
+  ],
+  "overlap": 120,
+  "agree": 95,
+  "percentAgreement": 0.7916666666666666,
+  "fleissKappa": null,
+  "pairwise": [
+    {
+      "a": "sa",
+      "b": "sb",
+      "n": 120,
+      "agree": 95,
+      "percent": 0.7916666666666666,
+      "kappa": 0.34725848563968664
+    }
+  ],
+  "disagreements": 0,
+  "resolvedDisagreements": 25,
+  "reasonMismatch": 0,
+  "pending": 0,
+  "complete": true
+}

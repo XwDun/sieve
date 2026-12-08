@@ -1,0 +1,136 @@
+{
+  "schema": "sieve/disputes@1",
+  "generatedAt": "2026-12-03T17:28:14.192Z",
+  "digest": "53ae069520a82645aa53745c7a2402a8354dddbe6d851a04341314f6f7188ef6",
+  "open": [
+    {
+      "recordId": "R005",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "滨河公共空间，封路后的行人计数",
+          "ts": "2026-12-03T17:12:05.849Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "滨河车行道改造，主体是道路空间而非绿地",
+          "ts": "2026-12-03T17:12:06.113Z"
+        }
+      },
+      "resolved": null
+    },
+    {
+      "recordId": "R010",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "925 人调查，访问频率",
+          "ts": "2026-12-03T17:12:05.870Z"
+        },
+        "sb": {
+          "decision": "maybe",
+          "reason": "M-NEED",
+          "note": "会议摘要，方法与样本细节不足，待查全文或报告",
+          "ts": "2026-12-03T17:12:06.132Z"
+        }
+      },
+      "resolved": null
+    },
+    {
+      "recordId": "R021",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "Attica 问卷，疫情前后使用变化",
+          "ts": "2026-12-03T17:12:05.917Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-O",
+          "note": "抽象只写了态度与感知，没有使用量",
+          "ts": "2026-12-03T17:12:06.184Z"
+        }
+      },
+      "resolved": null
+    },
+    {
+      "recordId": "R029",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "伊朗访问与态度",
+          "ts": "2026-12-03T17:12:05.954Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-DUP",
+          "note": "与 R011 同一研究（Birjand，同一作者组），重复发表",
+          "ts": "2026-12-03T17:12:06.218Z"
+        }
+      },
+      "resolved": null
+    },
+    {
+      "recordId": "R032",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "维尔纽斯偏好调查",
+          "ts": "2026-12-03T17:12:05.969Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-O",
+          "note": "偏好与设计需求，未见使用量",
+          "ts": "2026-12-03T17:12:06.230Z"
+        }
+      },
+      "resolved": null
+    },
+    {
+      "recordId": "R037",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "森林访问，含城市绿地",
+          "ts": "2026-12-03T17:12:05.989Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "研究对象是森林游憩，不在城市绿地范围",
+          "ts": "2026-12-03T17:12:06.251Z"
+        }
+      },
+      "resolved": null
+    }
+  ],
+  "resolved": [],
+  "reasonMismatch": [
+    {
+      "recordId": "R014",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "儿童使用与可达性",
+          "ts": "2026-12-03T17:12:05.886Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "对象是儿童，重点是可达性",
+          "ts": "2026-12-03T17:12:06.150Z"
+        }
+      }
+    }
+  ],
+  "pending": []
+}

@@ -1,0 +1,21 @@
+﻿node : 
+file:///C:/Users/phrixa/Desktop/%E7%AC%AC%E5%9B%9B%E6%9C%9F/%E7%A7%91%E7%A0%94-1/submission/plugin/src/workspace.ts:244
+At line:5 char:1
++ node tools/synthetic.mjs 600 $tmp 2>&1 | Out-File -FilePath $out -Enc ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (file:///C:/User...orkspace.ts:244:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    throw new Error(`workspace already initialised: ${reviewPath} (choose a new directory)`)
+          ^
+
+Error: workspace already initialised: 
+C:\Users\phrixa\AppData\Local\Temp\brain\brain-2oruqB\sieve-scale-20ce28\review\review.json (choose a new directory)
+    at initWorkspace (file:///C:/Users/phrixa/Desktop/%E7%AC%AC%E5%9B%9B%E6%9C%9F/%E7%A7%91%E7%A0%94-1/submission/plugi
+n/src/workspace.ts:244:11)
+    at file:///C:/Users/phrixa/Desktop/%E7%AC%AC%E5%9B%9B%E6%9C%9F/%E7%A7%91%E7%A0%94-1/tools/synthetic.mjs:135:12
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.19.0

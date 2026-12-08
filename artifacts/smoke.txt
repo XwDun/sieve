@@ -1,0 +1,70 @@
+[sieve] plugin loaded: sieve_init / next / decide / merge / resolve / verify
+ok   nine tools registered — sieve_init, sieve_next, sieve_decide, sieve_merge, sieve_resolve, sieve_verify, sieve_status, sieve_diff, sieve_log
+ok   sieve_init: schema + render
+ok   sieve_init: timeout declared
+ok   sieve_init: description long enough
+ok   sieve_init: parameters are JSON Schema for an object — properties dir, records, title, stage, members, criteria, codebook
+ok   sieve_init: presenters tolerate partial args
+ok   sieve_next: schema + render
+ok   sieve_next: timeout declared
+ok   sieve_next: description long enough
+ok   sieve_next: parameters are JSON Schema for an object — properties dir, member, limit
+ok   sieve_next: presenters tolerate partial args
+ok   sieve_decide: schema + render
+ok   sieve_decide: timeout declared
+ok   sieve_decide: description long enough
+ok   sieve_decide: parameters are JSON Schema for an object — properties dir, member, decisions, reopen
+ok   sieve_decide: presenters tolerate partial args
+ok   sieve_merge: schema + render
+ok   sieve_merge: timeout declared
+ok   sieve_merge: description long enough
+ok   sieve_merge: parameters are JSON Schema for an object — properties dir, allowPartial
+ok   sieve_merge: presenters tolerate partial args
+ok   sieve_resolve: schema + render
+ok   sieve_resolve: timeout declared
+ok   sieve_resolve: description long enough
+ok   sieve_resolve: parameters are JSON Schema for an object — properties dir, recordId, final, note, agreedBy, unilateral
+ok   sieve_resolve: presenters tolerate partial args
+ok   sieve_verify: schema + render
+ok   sieve_verify: timeout declared
+ok   sieve_verify: description long enough
+ok   sieve_verify: parameters are JSON Schema for an object — properties dir, allowIncomplete
+ok   sieve_verify: presenters tolerate partial args
+ok   sieve_status: schema + render
+ok   sieve_status: timeout declared
+ok   sieve_status: description long enough
+ok   sieve_status: parameters are JSON Schema for an object — properties dir
+ok   sieve_status: presenters tolerate partial args
+ok   sieve_diff: schema + render
+ok   sieve_diff: timeout declared
+ok   sieve_diff: description long enough
+ok   sieve_diff: parameters are JSON Schema for an object — properties dir, from
+ok   sieve_diff: presenters tolerate partial args
+ok   sieve_log: schema + render
+ok   sieve_log: timeout declared
+ok   sieve_log: description long enough
+ok   sieve_log: parameters are JSON Schema for an object — properties dir, recordId, limit
+ok   sieve_log: presenters tolerate partial args
+
+工作区已建立：Smoke: park use during COVID-19
+ok   next returns unscreened records
+ok   codebook prefix mismatch is rejected — kx：写入 0 条，进度 4/4
+ok   merge reports disagreement count — 合并完成：共同覆盖 4 条，一致率 75.0%（kx-zz κ=0.500）
+ok   merge prints a content-addressed commit — 合并提交 9625ba1，父提交 kx@2290016 + zz@a9b641e
+ok   status shows branches and last merge
+ok   status reports clean merge artifacts
+ok   diff is empty right after a merge — # diff 9625ba1 (merge @ 2026-12-04T11:53:00.792Z) .. HEAD (kx@2290016 zz@a9b641e)
+ok   sheet lists only the disputed record
+ok   resolve records the agreed outcome
+ok   diff lists the new verdict against the last merge — # diff 9625ba1 (merge @ 2026-12-04T11:53:00.792Z) .. HEAD (kx@2290016 zz@ad22e12)
+ok   diff also reports the new resolution — # diff 9625ba1 (merge @ 2026-12-04T11:53:00.792Z) .. HEAD (kx@2290016 zz@ad22e12)
+ok   status flags stale merge artifacts — 未决分歧 0 · 未判定 0 · 已定案 1
+ok   verify fails while the merge is stale — FAIL · 12/13 项通过 · 记录 4 条 · Smoke: park use during COVID-19
+ok   log lists merge commits newest first — c0fd96e  2026-12-04T11:53:00.821Z  merge  kx@2290016 + zz@ad22e12 + res@883d88e  4 条 75.0% 分歧 1（未决 0）
+ok   record log shows both members and the resolution — 2026-12-04T11:53:00.777Z  kx  exclude X-O
+ok   verify passes on a clean workspace — PASS · 13/13 项通过 · 记录 4 条 · Smoke: park use during COVID-19
+ok   verify checks history and refs — PASS · 13/13 项通过 · 记录 4 条 · Smoke: park use during COVID-19
+ok   verify catches a tampered log line — FAIL · 9/13 项通过 · 记录 4 条 · Smoke: park use during COVID-19
+
+all checks passed
+workspace used: C:\Users\phrixa\AppData\Local\Temp\brain\brain-2oruqB\sieve-smoke-oU4z4b\review

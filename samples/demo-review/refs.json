@@ -1,0 +1,27 @@
+{
+  "schema": "sieve/refs@1",
+  "branches": {
+    "sa": "f1f2ba465e709cacfd0672ba94be3d477933142bee555d9230f80e0ed70e115a",
+    "sb": "60bdf50344e365fc153d5b4ae9939a3fe9b858b6f64fd585e569095a1cd46aa7",
+    "res": "35da3c2a5067eded6d380e7bdf9d258901c7b2813578eea30d7882c8508797cd"
+  },
+  "merges": [
+    {
+      "id": "074f54185f1af20deb6928c9414e75a203ddcc7c2c821a442028b973e46e9515",
+      "short": "074f541",
+      "ts": "2026-12-03T17:21:28.730Z",
+      "seq": 1,
+      "parents": {
+        "sa": "f1f2ba465e709cacfd0672ba94be3d477933142bee555d9230f80e0ed70e115a",
+        "sb": "60bdf50344e365fc153d5b4ae9939a3fe9b858b6f64fd585e569095a1cd46aa7",
+        "res": "35da3c2a5067eded6d380e7bdf9d258901c7b2813578eea30d7882c8508797cd"
+      },
+      "digest": "50db12284ea26db3c7938c292728e5c5ef74ce07ba6feaa1f1f7e9c1c1ebe605",
+      "records": 40,
+      "agreement": 0.85,
+      "disputes": 6,
+      "open": 0
+    }
+  ],
+  "updatedAt": "2026-12-03T17:21:28.730Z"
+}

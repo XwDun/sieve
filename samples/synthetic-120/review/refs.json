@@ -1,0 +1,42 @@
+{
+  "schema": "sieve/refs@1",
+  "branches": {
+    "sa": "8fd156162c50bb30894012e39eee6b578b3e5ee8184c58f68f887473d4afdd15",
+    "sb": "26e4a177434a289ffbff7a93e58edfa3562fafcdeee61cf1854c6bfc65644b4c",
+    "res": "43c69bffceb678aa70b01915c75adfdd46ac584e2c557d9456deae968b94195d"
+  },
+  "merges": [
+    {
+      "id": "0e824c36327ad033b7ef45e905dcdd7daf14fb072ee3fe8b58d2cdc7be49024b",
+      "short": "0e824c3",
+      "ts": "2026-12-04T11:52:56.636Z",
+      "seq": 1,
+      "parents": {
+        "sa": "8fd156162c50bb30894012e39eee6b578b3e5ee8184c58f68f887473d4afdd15",
+        "sb": "26e4a177434a289ffbff7a93e58edfa3562fafcdeee61cf1854c6bfc65644b4c"
+      },
+      "digest": "49e674f69e0a147cde059f6cdb580a34a886bc9619c797cc761939affe83bf07",
+      "records": 120,
+      "agreement": 0.7916666666666666,
+      "disputes": 25,
+      "open": 25
+    },
+    {
+      "id": "e3a54d98a1f9bee768add632c80ab0e102e1519f699b921b914ecc9c840ad88f",
+      "short": "e3a54d9",
+      "ts": "2026-12-04T11:52:56.808Z",
+      "seq": 2,
+      "parents": {
+        "sa": "8fd156162c50bb30894012e39eee6b578b3e5ee8184c58f68f887473d4afdd15",
+        "sb": "26e4a177434a289ffbff7a93e58edfa3562fafcdeee61cf1854c6bfc65644b4c",
+        "res": "43c69bffceb678aa70b01915c75adfdd46ac584e2c557d9456deae968b94195d"
+      },
+      "digest": "7a5433ae104ae81557b7633af2a65f866a6058d94b34fb53b2b10c061544fe53",
+      "records": 120,
+      "agreement": 0.7916666666666666,
+      "disputes": 25,
+      "open": 0
+    }
+  ],
+  "updatedAt": "2026-12-04T11:52:56.808Z"
+}

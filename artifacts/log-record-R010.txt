@@ -1,0 +1,5 @@
+# R010 · Urban nature exposure in the time of COVID-19: associations between visitation patterns, mental health and perceived value
+
+2026-12-03T17:12:05.870Z  sa  include I-O — 925 人调查，访问频率
+2026-12-03T17:12:06.132Z  sb  maybe M-NEED — 会议摘要，方法与样本细节不足，待查全文或报告
+2026-12-03T17:12:16.195Z  sa+sb  定案 include — 会议摘要报告了 925 人调查的访问频率与感知，O 成立；数据细节不足已在备注记录，纳入时标注'会议摘要'

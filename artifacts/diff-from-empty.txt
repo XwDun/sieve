@@ -1,0 +1,94 @@
+# diff empty (start) .. HEAD (sa@f1f2ba4 sb@60bdf50)
+
+分支 sa：empty → f1f2ba4
+分支 sb：empty → 60bdf50
+
+## 判定变化 80 条
++ R001  sa  exclude X-P
++ R001  sb  exclude X-P
++ R002  sa  exclude X-P
++ R002  sb  exclude X-P
++ R003  sa  exclude X-D
++ R003  sb  exclude X-D
++ R004  sa  include I-O
++ R004  sb  include I-O
++ R005  sa  include I-P
++ R005  sb  exclude X-P
++ R006  sa  exclude X-P
++ R006  sb  exclude X-P
++ R007  sa  include I-O
++ R007  sb  include I-O
++ R008  sa  exclude X-D
++ R008  sb  exclude X-D
++ R009  sa  exclude X-P
++ R009  sb  exclude X-P
++ R010  sa  include I-O
++ R010  sb  maybe M-NEED
++ R011  sa  include I-O
++ R011  sb  include I-O
++ R012  sa  include I-O
++ R012  sb  include I-O
++ R013  sa  include I-O
++ R013  sb  include I-O
++ R014  sa  include I-O
++ R014  sb  include I-P
++ R015  sa  exclude X-O
++ R015  sb  exclude X-O
++ R016  sa  include I-O
++ R016  sb  include I-O
++ R017  sa  include I-O
++ R017  sb  include I-O
++ R018  sa  include I-O
++ R018  sb  include I-O
++ R019  sa  include I-O
++ R019  sb  include I-O
++ R020  sa  include I-O
++ R020  sb  include I-O
++ R021  sa  include I-O
++ R021  sb  exclude X-O
++ R022  sa  exclude X-P
++ R022  sb  exclude X-P
++ R023  sa  include I-O
++ R023  sb  include I-O
++ R024  sa  include I-O
++ R024  sb  include I-O
++ R025  sa  include I-O
++ R025  sb  include I-O
++ R026  sa  include I-O
++ R026  sb  include I-O
++ R027  sa  include I-O
++ R027  sb  include I-O
++ R028  sa  include I-O
++ R028  sb  include I-O
++ R029  sa  include I-O
++ R029  sb  exclude X-DUP
++ R030  sa  include I-O
++ R030  sb  include I-O
++ R031  sa  include I-O
++ R031  sb  include I-O
++ R032  sa  include I-O
++ R032  sb  exclude X-O
++ R033  sa  include I-O
++ R033  sb  include I-O
++ R034  sa  include I-O
++ R034  sb  include I-O
++ R035  sa  include I-O
++ R035  sb  include I-O
++ R036  sa  include I-O
++ R036  sb  include I-O
++ R037  sa  include I-P
++ R037  sb  exclude X-P
++ R038  sa  include I-O
++ R038  sb  include I-O
++ R039  sa  include I-O
++ R039  sb  include I-O
++ R040  sa  exclude X-D
++ R040  sb  exclude X-D
+
+## 新定案 6 条
++ R005 → exclude  两人核对摘要：对象是 Mainkai 滨河车行道封闭后的行人计数，绿地不是研究单元，按 P 排除；可作为讨论'街道空间替代绿地'的旁证引用
++ R010 → include  会议摘要报告了 925 人调查的访问频率与感知，O 成立；数据细节不足已在备注记录，纳入时标注'会议摘要'
++ R021 → include  摘要后半段给出疫情前后使用频率的对比，O 成立；B 方仅凭'态度与感知'判断排除，核对后改判纳入
++ R029 → exclude  与 R011 为同一 Birjand 研究的两次发表（作者组与样本一致），保留 R011，按重复记录排除
++ R032 → include  问卷同时询问了隔离期间的绿地使用变化，O 成立，纳入；设计需求部分作为讨论材料
++ R037 → exclude  研究对象为森林游憩（瑞士全国面板），不属城市绿地，按 P 排除；结论中作为城乡对比引用

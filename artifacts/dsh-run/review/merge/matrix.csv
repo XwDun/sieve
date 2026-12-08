@@ -1,0 +1,7 @@
+record_id,sa_decision,sb_decision,sa_reason,sb_reason,status
+R003,exclude,exclude,X-D,X-O,agree
+R004,include,include,I-O,I-O,agree
+R005,include,include,I-P,I-O,agree
+R010,maybe,include,M-NEED,I-O,resolved
+R021,exclude,include,X-O,I-O,resolved
+R022,exclude,exclude,X-P,X-P,agree

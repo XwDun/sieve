@@ -1,0 +1,184 @@
+{
+  "schema": "sieve/disputes@1",
+  "generatedAt": "2026-12-03T17:28:14.005Z",
+  "digest": "50db12284ea26db3c7938c292728e5c5ef74ce07ba6feaa1f1f7e9c1c1ebe605",
+  "open": [],
+  "resolved": [
+    {
+      "recordId": "R005",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "滨河公共空间，封路后的行人计数",
+          "ts": "2026-12-03T17:12:05.849Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "滨河车行道改造，主体是道路空间而非绿地",
+          "ts": "2026-12-03T17:12:06.113Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "两人核对摘要：对象是 Mainkai 滨河车行道封闭后的行人计数，绿地不是研究单元，按 P 排除；可作为讨论'街道空间替代绿地'的旁证引用",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-03T17:12:16.095Z"
+      }
+    },
+    {
+      "recordId": "R010",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "925 人调查，访问频率",
+          "ts": "2026-12-03T17:12:05.870Z"
+        },
+        "sb": {
+          "decision": "maybe",
+          "reason": "M-NEED",
+          "note": "会议摘要，方法与样本细节不足，待查全文或报告",
+          "ts": "2026-12-03T17:12:06.132Z"
+        }
+      },
+      "resolved": {
+        "final": "include",
+        "note": "会议摘要报告了 925 人调查的访问频率与感知，O 成立；数据细节不足已在备注记录，纳入时标注'会议摘要'",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-03T17:12:16.195Z"
+      }
+    },
+    {
+      "recordId": "R021",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "Attica 问卷，疫情前后使用变化",
+          "ts": "2026-12-03T17:12:05.917Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-O",
+          "note": "抽象只写了态度与感知，没有使用量",
+          "ts": "2026-12-03T17:12:06.184Z"
+        }
+      },
+      "resolved": {
+        "final": "include",
+        "note": "摘要后半段给出疫情前后使用频率的对比，O 成立；B 方仅凭'态度与感知'判断排除，核对后改判纳入",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-03T17:12:16.288Z"
+      }
+    },
+    {
+      "recordId": "R029",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "伊朗访问与态度",
+          "ts": "2026-12-03T17:12:05.954Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-DUP",
+          "note": "与 R011 同一研究（Birjand，同一作者组），重复发表",
+          "ts": "2026-12-03T17:12:06.218Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "与 R011 为同一 Birjand 研究的两次发表（作者组与样本一致），保留 R011，按重复记录排除",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-03T17:12:16.385Z"
+      }
+    },
+    {
+      "recordId": "R032",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "维尔纽斯偏好调查",
+          "ts": "2026-12-03T17:12:05.969Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-O",
+          "note": "偏好与设计需求，未见使用量",
+          "ts": "2026-12-03T17:12:06.230Z"
+        }
+      },
+      "resolved": {
+        "final": "include",
+        "note": "问卷同时询问了隔离期间的绿地使用变化，O 成立，纳入；设计需求部分作为讨论材料",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-03T17:12:16.500Z"
+      }
+    },
+    {
+      "recordId": "R037",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "森林访问，含城市绿地",
+          "ts": "2026-12-03T17:12:05.989Z"
+        },
+        "sb": {
+          "decision": "exclude",
+          "reason": "X-P",
+          "note": "研究对象是森林游憩，不在城市绿地范围",
+          "ts": "2026-12-03T17:12:06.251Z"
+        }
+      },
+      "resolved": {
+        "final": "exclude",
+        "note": "研究对象为森林游憩（瑞士全国面板），不属城市绿地，按 P 排除；结论中作为城乡对比引用",
+        "agreedBy": [
+          "sa",
+          "sb"
+        ],
+        "ts": "2026-12-03T17:12:16.595Z"
+      }
+    }
+  ],
+  "reasonMismatch": [
+    {
+      "recordId": "R014",
+      "cells": {
+        "sa": {
+          "decision": "include",
+          "reason": "I-O",
+          "note": "儿童使用与可达性",
+          "ts": "2026-12-03T17:12:05.886Z"
+        },
+        "sb": {
+          "decision": "include",
+          "reason": "I-P",
+          "note": "对象是儿童，重点是可达性",
+          "ts": "2026-12-03T17:12:06.150Z"
+        }
+      }
+    }
+  ],
+  "pending": []
+}

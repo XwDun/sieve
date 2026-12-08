@@ -1,0 +1,7 @@
+# Sieve bundle patch, declared by package.json -> dsh.bundle.patch.
+# Installed with `dsh plugin --profile <p> add <path>`, the profile resolves the
+# entry by package name, so no absolute path is needed here.
+- insert:
+    - id: sieve
+      name: dsh-sieve
+      config: {}
