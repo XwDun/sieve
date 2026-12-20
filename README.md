@@ -170,7 +170,7 @@ node plugin/scripts/sieve-cli.ts status --dir samples/demo-review
 | 对比项目 | 加载 Sieve（插件 + Skill） | 基础 Agent 裸跑 |
 | --- | --- | --- |
 | 模型及档位 | deepseek-flash（deepseek-official），DSH headless，workspace-write | deepseek-flash（deepseek-official），DSH headless，workspace-write |
-| 任务完成情况 | 调用 `sieve_status`、`sieve_next`、6 次 `sieve_decide`、`sieve_merge`、2 次 `sieve_resolve`、再次 `sieve_merge`、`sieve_diff`、`sieve_verify`；14 次工具调用、11 步；13/13 通过 | 读取 6 条记录与 codebook，写入 `decisions-b.json`（6 条），读取 A 的判定并比对，写出 `baseline-report.md`；17 次工具调用、16 步；报告覆盖 6/6、一致 4 条（66.7%）、分歧 R010 / R021 |
+| 任务完成情况 | 调用 `sieve_status`、`sieve_next`、1 次 `sieve_decide`（写入 6 条）、`sieve_merge`、2 次 `sieve_resolve`、再次 `sieve_merge`、`sieve_diff`、`sieve_verify`；14 次工具调用、11 步；13/13 通过 | 读取 6 条记录与 codebook，写入 `decisions-b.json`（6 条），读取 A 的判定并比对，写出 `baseline-report.md`；17 次工具调用、16 步；报告覆盖 6/6、一致 4 条（66.7%）、分歧 R010 / R021 |
 | 实际效果 | B 判定 R004、R005、R010、R021 为 include，R003、R022 为 exclude；R010、R021 两条分歧定 include；理由逐条用单个 codebook 编码；有哈希链、两次合并提交 `deb42b4` / `551b9c6`、refs、讨论单与 diff | B 判定与 Sieve 相同；一致率 66.7% 与 Sieve 相同；报告给出分歧与定案；理由编码写成组合码（如 `I-P;I-E;I-O;I-D`）；计数由 Markdown 报告陈述 |
 | 原始产物或链接 | `artifacts/dsh-run/review/`、`artifacts/dsh-session.md` | `artifacts/baseline-run/review-bare/decisions-b.json`、`baseline-report.md`、`prompt-baseline.txt`、`session.jsonl` |
 | 耗时、Token 消耗 | 36.4 s；总 216,801 tokens（输入 14,470，输出 5,851，缓存读 196,480） | 64.6 s；总 400,265 tokens（输入 23,302，输出 16,003，缓存读 360,960） |
@@ -200,7 +200,7 @@ node plugin/scripts/sieve-cli.ts status --dir samples/demo-review
 
 **第四，修改可以被定位到日志行。** 篡改检查中手改一行，核对报告给出断裂行号、存储哈希与重算哈希；`verify` 13 项同时暴露 `chains`、`merge`、`counts` 三处失败。这个能力直接来自逐条哈希链与树摘要的设计。
 
-**第五，真实 DSH 会话证明工具链可用。** 模型在 DSH 0.2.2-rc.5 中调用 9 个工具，自动完成筛选、两次合并、两条分歧定案、差异比较与核对；参数 schema 经过 provider 校验，工具调用链完整。
+**第五，真实 DSH 会话证明工具链可用。** 模型在 DSH 0.2.2-rc.5 中调用 `sieve_status`、`sieve_next`、`sieve_decide`、`sieve_merge`、`sieve_resolve`、`sieve_diff`、`sieve_verify` 七类工具，自动完成筛选、两次合并、两条分歧定案、差异比较与核对；参数 schema 经过 provider 校验，工具调用链完整。
 
 #### 3.3 遗憾是什么？
 
