@@ -1,0 +1,38 @@
+[
+  {
+    "recordId": "R003",
+    "decision": "exclude",
+    "reason": "X-O",
+    "note": "研究对象是城市绿地，且以COVID-19封锁为背景；但结果仅为Google Trends中“go for a walk”等搜索兴趣的相对变化，作者亦明确说明搜索不等于实际外出，未报告公园/绿地的使用量或使用行为。该文属于短篇评论/趋势解读，缺少绿地使用的原始测量，故按X-O排除。"
+  },
+  {
+    "recordId": "R004",
+    "decision": "include",
+    "reason": "I-P;I-E;I-O;I-D",
+    "note": "P为城市/社区公园；E为COVID-19疫情及政府响应政策；O为公园访问量（Google Community Mobility Reports）；D为全球、区域、国家层面的实证分析，并结合Oxford Coronavirus Government Response Tracker。四项均满足。"
+  },
+  {
+    "recordId": "R005",
+    "decision": "include",
+    "reason": "I-P;I-E;I-O;I-D",
+    "note": "P为Frankfurt Mainkai滨水开放空间，属于城市滨水/河岸公共空间；E为2020年5月新冠疫情限制期，并与2019年7月干预前基线比较；O报告行人、骑行者计数及停留/社交等使用行为；D为现场计数与行为观察。"
+  },
+  {
+    "recordId": "R010",
+    "decision": "include",
+    "reason": "I-P;I-E;I-O;I-D",
+    "note": "P为城市绿地（UGS）和城市蓝空间（UBS）；E为COVID-19第三波及封锁措施，比较封锁前后；O报告访问频率、停留时长、访问类型、动机及继续访问意愿；D为2021年2月925名参与者的线上问卷。"
+  },
+  {
+    "recordId": "R021",
+    "decision": "include",
+    "reason": "I-P;I-E;I-O;I-D",
+    "note": "P为Attica地区城市公共空间，尤其绿地；E为COVID-19第二波限制措施期间（摘要标注7/11/20–3/7/21）；O报告到访频率（45%每日或每周3-4次）、疫情期间访问增加及偏好/态度；D为结构化问卷。"
+  },
+  {
+    "recordId": "R022",
+    "decision": "exclude",
+    "reason": "X-P",
+    "note": "研究对象是LMA Gastro声门上气道装置在胃肠内镜中的应用，属于临床麻醉器械综述/经验交流；与城市绿地、疫情暴露及绿地使用均无关，故按X-P排除。"
+  }
+]

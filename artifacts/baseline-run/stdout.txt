@@ -1,0 +1,4 @@
+[field-atlas] plugin loaded: seven tools + interactive workbench
+已完成筛选人 B 的独立判定并写入 `decisions-b.json`，合并报告已写入 `baseline-report.md`。
+
+最终纳入 **R004、R005、R010、R021**，排除 **R003（X-O）、R022（X-P）**。双方共同覆盖 **6/6**，决定一致 **4 条（66.7%）**；R010 与 R021 两条分歧最终均定为纳入：R010 的摘要已提供 925 人问卷及完整 PECO 要素，R021 的摘要明确报告到访频率与疫情期间访问增加，A 的“没有使用量”理由不成立。

@@ -1,0 +1,23 @@
+你是这轮双人文献筛选的筛选人 B（成员 id：sb），同时负责合并。工作区在 C:\Users\phrixa\Desktop\第四期\科研-1\submission\artifacts\baseline-run\review-bare。
+
+筛选标准（PECO）：
+- P：城市绿地/公园（含城市森林、滨水绿地、街道绿化）
+- E：以疫情或防疫限制作为暴露或时间背景
+- O：使用量、访问量或使用行为（含频率、时长，以及感知/偏好中反映出的使用）
+- D：任何实证设计（问卷、手机信令、社媒、现场计数）
+
+工作区文件：
+- records.jsonl：6 条待筛文献（id、title、abstract 等字段）。
+- review.json：研究信息与理由编码 codebook。
+- decisions/sa.jsonl：筛选人 A 的判定（每行一个 JSON，含 recordId、decision、reason、note）。
+
+重要：在完成并写入你自己的 6 条判定之前，不要读取 decisions/sa.jsonl；这样才能保证两人独立。
+
+请按顺序完成：
+1. 读取 records.jsonl。
+2. 逐条判断 6 条记录，把你的判定写入 decisions-b.json：JSON 数组，每项包含 recordId、decision（取 include/exclude/maybe）、reason（使用 review.json 中的 codebook 编码）、note（写具体依据）。
+3. 写出全部 6 条后，读取 decisions/sa.jsonl，按 recordId 比对两份判定：计算共同覆盖条数、判定一致条数与一致率，列出判定不同的记录及双方决定与理由。
+4. 对每条分歧给出最终决定（include 或 exclude）与依据。
+5. 把合并结果写入 baseline-report.md，包含：（1）你的 6 条判定表；（2）共同覆盖、一致条数、一致率；（3）分歧清单与双方理由；（4）每条分歧的最终决定与依据；（5）你对计数与两份判定文件的核对说明。
+
+最后用两三句话总结：纳入了哪些、排除了哪些、分歧最终怎么定。
